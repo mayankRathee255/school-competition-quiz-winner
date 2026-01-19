@@ -1,0 +1,24 @@
+{
+    "name": "Three teams A,B,C competed in the quiz competition in your school. The score  was 85, 200, and 350 respectively. Create a code in Make Code Arcade to find  the winner team. ",
+    "description": "",
+    "dependencies": {
+        "device": "*"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md",
+        "assets.json"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "target": "2.0.63",
+        "targetId": "arcade"
+    },
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "blocksprj"
+}
